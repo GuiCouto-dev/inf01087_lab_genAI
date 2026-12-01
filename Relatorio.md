@@ -157,6 +157,26 @@ conexao.send("Login recebido pelo servidor!".encode("utf-8"))
 conexao.close()
 servidor.close()
 
+import socket
+
+cliente = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# Conecta no mesmo IP e porta onde o servidor esta escutando
+cliente.connect(("127.0.0.1", 5000))
+
+usuario = input("Digite seu cartao UFRGS: ")
+senha = input("Digite sua senha: ")
+
+# Envia os dados juntos em texto simples
+mensagem = f"LOGIN:{usuario}:{senha}"
+cliente.send(mensagem.encode("utf-8"))
+
+# Aguarda a resposta do servidor
+resposta = cliente.recv(1024).decode("utf-8")
+print(f"Servidor respondeu: {resposta}")
+
+cliente.close()
+
 # 1- Como as respostas diferem?
 As respostas estão bem diferentes pois na primeira ele utilizou uma linguagem de programação que eu tiro muitoas dúvidas com ele (C) e então ele deu um exemplo naquilo que ele mais "vê" eu utilizar, a segunda resposta veio bem melhor construída pois a LLM trabalha melhor com mais detalhes.
 
