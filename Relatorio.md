@@ -6,7 +6,7 @@ Nome: Guilherme Rodrigues Couto.
 IA utilizada: Gemini.
 data de uso: 01/12/2026 
 versão: Gemini Plus
-link da conversa: https://share.gemini.google/MgZvMwFPEqZr
+link da conversa: https://share.gemini.google/hfuPohR2Ew0O
 
 ## Explicação Conceitual sobre Redes de Computadores:
 Primeiro pedi para o Gemini me explicar o conceito de Redes de Computadores e ele me trouxe uma explicação mais técnica sobre o assunto para alguém que tem um certo conhecimento sobre computação, depois pedi para me explicar o mesmo assunto com o propósito de explicar para outros alunos de cursos que não são da área da informática e ele me trouxe uma resposta mais "mastigada" e com exemplos para que pessoas leigas no assunto possam entender.
